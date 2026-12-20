@@ -3240,6 +3240,9 @@ def _save_excel(jobs: list):
     ws.title = SHEET_NAME
     ws.append(EXCEL_HEADERS)
     for job in jobs:
+        # Strip invalid XML controls only from the Excel copy.
+        job = {k: re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", v)
+               if isinstance(v, str) else v for k, v in job.items()}
         ws.append([
             job["jobTitle"],
             job["jobType"],
