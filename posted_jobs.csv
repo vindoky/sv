@@ -1,4 +1,40 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Applied AI Engineer (Remote, Santa Ana)",Full-time,,1 - 2 Years,El Salvador,Advertising Services,2026-12-20,2027-03-26,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As Applied AI Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+
+We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+
+Our work sits at the intersection of:
+• Website strategy, design, and development
+• Search engine optimization built for long term compounding growth
+• Paid media tied directly to cost per acquisition and revenue
+• Analytics and reporting leadership can trust
+
+We are often brought in when:
+• A website redesign is overdue and revenue performance matters
+• SEO or PPC spend lacks accountability or clarity
+• Marketing data is inconsistent, incomplete, or unreliable
+• Internal teams need a strong external partner, not another vendor
+
+How we work:
+• Strategy before execution
+• Clear ownership and accountability
+• Fewer tools, cleaner data
+• Decisions driven by evidence, not opinions
+
+Who we work best with:
+• Teams focused on long term ROI over short term tactics
+
+Blacksmith Agency is intentionally selective.
+We are not built for churn, volume, or vanity metrics.
+
+If you are looking for:
+• A website that supports revenue, not just branding
+• Marketing channels that work together, not in silos
+• Clear answers to where growth is coming from and why
+
+That is the work we do.",https://sv.linkedin.com/jobs/view/applied-ai-engineer-remote-santa-ana-at-blacksmith-agency-4506354932,2027-03-26,"30,00 US$
+ -
+ 50,00 US$"
 Senior Security Engineer - Remote Work,Full-time,,3 - 5 Years,El Salvador,IT Services and IT Consulting,2026-12-23,2027-03-26,"At Baires Dev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4, 000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. Senior Security Engineer at Baires Dev In this role, you'll drive supply chain and cloud-native security across hundreds of services, designing hardened container images and securing Kubernetes workloads at scale. Building Go-based security automation, you'll work directly with engineering teams through Git PR workflows, committing patches yourself rather than just flagging issues. This is your opportunity to be a strong coder first and a security expert second, applying sharp engineering judgment to distinguish good code from bad, AI-generated or otherwise. What You'll Do:- Design hardened container base images and secure Kubernetes workloads.- Build Go-based security automation tooling.- Drive vulnerability remediation with engineering teams via Git PR workflows, including committing patches directly.- Perform SCA, SAST, and DAST triage, taking vulnerabilities from discovery to patch.- Harden CI/CD pipelines, Ia C templates, and Helm charts against supply chain risks. What we are looking for:- 5+ years of experience in software engineering with a security focus.- Strong proficiency in Go for security automation tooling.- Experience with container security, including hardened base images, Kubernetes runtime security, network policies, and admission controllers.- Experience with SCA and large-scale dependency vulnerability remediation, including SAST, DAST, and triage to patch.- Background in supply chain security, including CI/CD hardening, Ia C templates, Helm charts, and third-party dependencies.- Experience with Terraform for provisioning security controls.- Experience with AWS cloud security, with Azure as a secondary platform, focused on container orchestration.- Experience applying AI to security, such as LLMs or MCP for automated vulnerability fixing or alert grouping, or a strong conceptual understanding of these approaches.- Advanced proficiency in English. Nice to have:- Experience with Node. js development.- Familiarity with Artifactory or JFrog.- Experience with zero-CVE container vendors such as Chainguard or similar.- Knowledge of the OWASP Top 10.- Familiarity with supply chain frameworks such as SLSA.- Experience with FIPS compliance and cipher migration. How we do make your work (and your life) easier:- 100% remote work (from anywhere).- Excellent compensation in USD or your local currency if preferred- Hardware and software setup for you to work from home.- Flexible hours: create your own schedule.- Paid parental leaves, vacations, and holidays.- Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.- Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities. Apply now and become part of a global team where your unique talents can truly thrive!",https://www.bairesdev.com/careers,https://www.linkedin.com/company/bairesdev,BairesDev,https://media.licdn.com/dms/image/v2/D4E0BAQGNvQASzrdL_w/company-logo_200_200/company-logo_200_200/0/1687874736484/bairesdev_logo?e=2147483647&v=beta&t=1x4m_AFUqlUMZRbye1rU_IE4xDg5VLZsJ8HB0tg4Svk,IT Services and IT Consulting,2009,Privately Held,https://www.bairesdev.com/,"San Francisco, California","BairesDev is your expert partner, working alongside you to build high-quality software — AI for the speed, top 1% engineers for the precision.
 
 We mean ""top 1%"" literally: we receive more than 2 million applications a year and hire fewer than 1% of them. That is the standard every engineer on your team has met — 4,000+ senior engineers across the Americas and the Caribbean, in 50 countries, working in your time zone.
@@ -4715,12 +4751,3 @@ Our talent are specialized in providing advanced support in administrative areas
 Learn more: www.execviva.com",https://sv.linkedin.com/jobs/view/bilingual-virtual-executive-assistant-remote-at-viva-talent-4504364534,2027-03-20,"1500,00 US$
  -
  2000,00 US$"
-Operarios de Produccion,Full-time,,,"La Libertad, La Libertad, El Salvador",,2026-12-09,2027-03-20,Buena condición física Realizar trabajo en ambiente de calor Sin inconvenientes de horarios extendidos o nocturnos (en algunos casos)Vivir en zonas cercanas de Lourdes Colón.,https://www.casaz.com.br,https://br.linkedin.com/company/casa-z,Casa Z,https://media.licdn.com/dms/image/v2/C4D0BAQH9im-EJ4UD7w/company-logo_200_200/company-logo_200_200/0/1630475150172/casa_z_logo?e=2147483647&v=beta&t=18VB15K6dsyD6d3SG_sFtKnMebmmM6zsODb4UgYBMcw,,,,https://www.casaz.com.br,,"A Casa Z nasce da união de duas tecnologias que prometem revolucionar a forma como produzimos e consumimos produtos atualmente.
-
-A primeira delas é a impressão em 3D que, apesar do seu amplo uso dentro da indústria para prototipagem rápida, a utilizamos para a produção de peças para o consumidor final! 
-
-A segunda tecnologia que pretendemos utilizar é a geometria generativa, que é a criação de formas geométricas a partir de parâmetros matemáticos, isso aliado a uma interface simples e amigável dá ao consumidor o poder de customizar a forma dos objetos de acordo com a sua preferência e/ou necessidades.
-
-Achou interessante? Então volte mais vezes para nos visitar e ver nossos novos produtos e novidades! 
-
-Obrigado!",https://sv.linkedin.com/jobs/view/operarios-de-produccion-at-casa-z-4502282942,2027-03-20,
